@@ -30,4 +30,10 @@
 
 ## Linguagem
 
-- PHP 7
+- PHP 8.2+ (Laravel 12)
+
+## Assets e testes
+
+- `npm ci` e `npm run prod` para compilar os assets.
+- `npm run dev` compila para desenvolvimento; `npm run watch` recompila em alterações.
+- `vendor/bin/phpunit` executa os testes locais.
